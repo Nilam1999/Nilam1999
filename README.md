@@ -1,4 +1,4 @@
-<h1 align="center">🚀 YOUR_PROJECT_NAME</h1>
+<h1 align="center">🚀 DevOps Learning</h1>
 
 <p align="center">
   💡 A modern and scalable application built to solve real-world problems  
